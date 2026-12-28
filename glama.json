@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "gifts1912"
+  ],
+  "name": "multi-platform-content-repurpose-crosspost-mcp",
+  "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting."
+}

@@ -1,0 +1,9 @@
+# Changelog
+
+## 0.1.0 (2026-12-28)
+
+- Initial release of **Content Repurpose & Cross-Post · CrossPost** (`一稿多发与公众号转小红书 · CrossPost`).
+- Deterministic fact checklist extraction (`numbers`, `prices`, `dates`, `quotes`, `terms`, `urls`) from `.md`, `.txt`, `.docx`, or pasted text before multi-platform rewriting.
+- Platform-specific hard validation for **Xiaohongshu (RedNote)**, **WeChat Official Account**, **Zhihu**, **Toutiao**, **Douyin spoken scripts (15s / 30s / 60s)**, and **WeChat Channels** (`Intl.Segmenter` grapheme counting, hashtag caps, external URL rules, cross-channel bigram overlap check, basic banned-word pre-check, and AI-disclosure reminders).
+- Narrow-screen local studio (`crosspost serve` / DeepSeek Harness right sidebar / VS Code panel) with bilingual one-click demo, deterministic auto-fixes, and verified local `.md` / `.txt` + `crosspost-report.json` export.
+- Native packages for DeepSeek Harness (`dsh-multi-platform-content-repurpose-crosspost`), MCP (`multi-platform-content-repurpose-crosspost-mcp`), VS Code / Open VSX (`inkmap.crosspost-vscode`), Claude, Cursor, Codex, WorkBuddy, Qoder, and RED Skill.

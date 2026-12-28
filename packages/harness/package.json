@@ -1,0 +1,79 @@
+{
+  "name": "dsh-multi-platform-content-repurpose-crosspost",
+  "version": "0.1.0",
+  "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting.",
+  "homepage": "https://zhiyuanv.com/crosspost.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/multi-platform-content-repurpose-crosspost.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "一稿多发",
+    "公众号转小红书",
+    "多平台改写",
+    "小红书文案",
+    "文案改写",
+    "口播稿",
+    "一鱼多吃",
+    "改写",
+    "小红书",
+    "公众号",
+    "抖音",
+    "视频号",
+    "知乎",
+    "蚁小二",
+    "repurpose",
+    "cross-post",
+    "multi-platform",
+    "content repurposing",
+    "xiaohongshu",
+    "rednote",
+    "copywriting",
+    "deepseek",
+    "mcp",
+    "crosspost"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "skills",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

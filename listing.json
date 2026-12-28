@@ -1,0 +1,87 @@
+{
+  "name": "crosspost",
+  "displayName": "Content Repurpose & Cross-Post · CrossPost",
+  "displayNameShort": "Content Repurpose · CrossPost",
+  "displayNameZh": "一稿多发与公众号转小红书 · CrossPost",
+  "displayNameMiniZh": "一稿多发·CrossPost",
+  "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting.",
+  "descriptionZh": "一稿多发与公众号转小红书：多平台改写、一鱼多吃，把一篇母稿做文案改写为小红书文案、公众号、知乎、头条和抖音口播稿，数字品名引语逐项核对，标题字数和话题数硬校验，附违禁词初查；存本机不代发。",
+  "githubDescription": "Content repurpose & cross-post helper for DeepSeek Harness, Cursor & Claude Code. DeepSeek Harness 一稿多发、公众号转小红书与多平台改写插件：check facts, title limits and hashtags for each platform locally with no auto-posting.",
+  "capabilities": [
+    "Extract a fact checklist (numbers, prices, dates, names, quotes, links) from your source draft before rewriting",
+    "Generate adapted versions for Xiaohongshu (RedNote), WeChat Official Account, Zhihu, Toutiao, Douyin script (15/30/60s) and WeChat Channels",
+    "Hard-check title length, body length, hashtag count and fact preservation on every version; reject drifts with clear reasons",
+    "Run a basic banned-word and AI-disclosure pre-check on every adapted version",
+    "Export one file per platform to your local folder; no login, no scraping and no auto-posting"
+  ],
+  "capabilitiesZh": [
+    "改写前从母稿抽取事实清单（数字、价格、日期、人名品名、引语、链接）",
+    "把一篇母稿改写为小红书、公众号、知乎、头条、抖音口播（15/30/60秒）和视频号版本",
+    "对每个版本硬校验标题字数、正文字数、话题数和事实锁，走样即退回并说明原因",
+    "附带基础违禁词初查和AI内容声明提醒",
+    "每个平台导出一个文件存到本机目录；不登录、不抓取、不代发"
+  ],
+  "keywords": [
+    "一稿多发",
+    "公众号转小红书",
+    "多平台改写",
+    "小红书文案",
+    "文案改写",
+    "口播稿",
+    "一鱼多吃",
+    "改写",
+    "小红书",
+    "公众号",
+    "抖音",
+    "视频号",
+    "知乎",
+    "蚁小二",
+    "repurpose",
+    "cross-post",
+    "multi-platform",
+    "content repurposing",
+    "xiaohongshu",
+    "rednote",
+    "copywriting",
+    "deepseek",
+    "mcp",
+    "crosspost"
+  ],
+  "coreTerms": [
+    "repurpose"
+  ],
+  "githubTopics": [
+    "repurpose",
+    "content-repurposing",
+    "cross-post",
+    "multi-platform",
+    "social-media",
+    "xiaohongshu",
+    "rednote",
+    "wechat",
+    "douyin",
+    "zhihu",
+    "copywriting",
+    "rewriting",
+    "video-script",
+    "chinese",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/crosspost.html",
+  "repository": "https://github.com/gifts1912/multi-platform-content-repurpose-crosspost",
+  "packageNames": {
+    "harness": "dsh-multi-platform-content-repurpose-crosspost",
+    "mcp": "multi-platform-content-repurpose-crosspost-mcp"
+  },
+  "category": "productivity"
+}

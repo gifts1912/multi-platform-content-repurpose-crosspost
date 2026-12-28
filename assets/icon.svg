@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="crosspostBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="crosspostDoc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#crosspostBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <!-- Source Master Draft Card -->
+  <rect x="36" y="56" width="82" height="144" rx="14" fill="url(#crosspostDoc)"/>
+  <rect x="50" y="76" width="54" height="9" rx="4.5" fill="#0F766E"/>
+  <rect x="50" y="96" width="46" height="7" rx="3.5" fill="#94A3B8"/>
+  <rect x="50" y="112" width="54" height="7" rx="3.5" fill="#94A3B8"/>
+  <!-- Fact Lock Badge on Master Draft -->
+  <rect x="50" y="134" width="54" height="22" rx="6" fill="#CCFBF1"/>
+  <path d="M61 145.5 L66 150.5 L75 140.5" fill="none" stroke="#0F766E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="80" y="142" width="16" height="6" rx="3" fill="#0F766E"/>
+  <rect x="50" y="170" width="38" height="7" rx="3.5" fill="#CBD5E1"/>
+  <!-- Branch Connectors -->
+  <path d="M118 128 C134 128, 132 76, 148 76" fill="none" stroke="#99F6E4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M118 128 L148 128" fill="none" stroke="#99F6E4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M118 128 C134 128, 132 180, 148 180" fill="none" stroke="#99F6E4" stroke-width="4" stroke-linecap="round"/>
+  <!-- Target Channel Card 1 (RedNote / Social) -->
+  <rect x="148" y="52" width="72" height="44" rx="11" fill="#FFFFFF"/>
+  <circle cx="164" cy="74" r="6" fill="#F43F5E"/>
+  <rect x="176" y="67" width="32" height="6" rx="3" fill="#334155"/>
+  <rect x="176" y="78" width="22" height="5" rx="2.5" fill="#94A3B8"/>
+  <!-- Target Channel Card 2 (Article / WeChat) -->
+  <rect x="148" y="106" width="72" height="44" rx="11" fill="#FFFFFF"/>
+  <circle cx="164" cy="128" r="6" fill="#10B981"/>
+  <rect x="176" y="121" width="32" height="6" rx="3" fill="#334155"/>
+  <rect x="176" y="132" width="26" height="5" rx="2.5" fill="#94A3B8"/>
+  <!-- Target Channel Card 3 (Spoken Video Script) -->
+  <rect x="148" y="160" width="72" height="44" rx="11" fill="#FFFFFF"/>
+  <circle cx="164" cy="182" r="6" fill="#F59E0B"/>
+  <rect x="176" y="175" width="32" height="6" rx="3" fill="#334155"/>
+  <rect x="176" y="186" width="20" height="5" rx="2.5" fill="#94A3B8"/>
+</svg>
