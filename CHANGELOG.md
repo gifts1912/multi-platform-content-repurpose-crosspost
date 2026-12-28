@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-28)
+
+- Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
+
 ## 0.1.0 (2026-12-28)
 
 - Initial release of **Content Repurpose & Cross-Post · CrossPost** (`一稿多发与公众号转小红书 · CrossPost`).
