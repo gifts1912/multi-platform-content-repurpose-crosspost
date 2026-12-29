@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "crosspost",
   "displayName": "Content Repurpose & Cross-Post · CrossPost",
-  "version": "0.1.2",
+  "version": "0.1.1",
   "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

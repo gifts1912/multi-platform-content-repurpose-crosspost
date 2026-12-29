@@ -1,9 +1,5 @@
 # Changelog
 
-## 0.1.2 (2026-12-29)
-
-- Fix clipboard feedback in embedded editor panels and count successful CLI operations separately from demos.
-
 ## 0.1.1 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
