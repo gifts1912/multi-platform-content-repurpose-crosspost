@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/crosspost",
   "title": "Content Repurpose & Cross-Post · CrossPost",
   "description": "Content repurpose & cross-post: turn one draft into platform versions with fact and limit checks.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/crosspost.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "multi-platform-content-repurpose-crosspost-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
