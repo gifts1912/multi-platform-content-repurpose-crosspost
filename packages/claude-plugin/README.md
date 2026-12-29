@@ -1,6 +1,6 @@
 # Content Repurpose & Cross-Post · CrossPost
 
-Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting.
+Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, WeChat Channels, Zhihu, Toutiao and Douyin video script versions; check numbers, names, quotes, title limits and hashtags locally with no auto-posting.
 
 ## Documentation
 

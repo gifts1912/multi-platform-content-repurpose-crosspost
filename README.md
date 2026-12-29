@@ -1,6 +1,6 @@
 # Content Repurpose & Cross-Post · CrossPost
 
-Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, Zhihu, Toutiao and Douyin script versions; numbers, names and quotes are checked, title length and hashtags fit each platform. Local, no auto-posting.
+Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, WeChat Channels, Zhihu, Toutiao and Douyin video script versions; check numbers, names, quotes, title limits and hashtags locally with no auto-posting.
 
 ![CrossPost Overview](https://www.zhiyuanv.com/gifs/demo-crosspost-en.gif)
 
@@ -14,7 +14,7 @@ Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeCha
 
 # 一稿多发与公众号转小红书 · CrossPost
 
-一稿多发与公众号转小红书：多平台改写、一鱼多吃，把一篇母稿做文案改写为小红书文案、公众号、知乎、头条和抖音口播稿，数字品名引语逐项核对，标题字数和话题数硬校验，附违禁词初查；存本机不代发。
+一稿多发与公众号转小红书：支持长文转小红书、多平台改写与一鱼多吃，把母稿做文案改写为小红书文案、公众号、知乎、头条、视频号和抖音口播稿，核对数字品名引语，硬校验标题字数与话题数，附违禁词初查；存本机不代发。
 
 ![CrossPost 中文多平台改写演示](https://www.zhiyuanv.com/gifs/demo-crosspost-zh.gif)
 
