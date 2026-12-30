@@ -1,6 +1,6 @@
 {
   "name": "dsh-multi-platform-content-repurpose-crosspost",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Content repurpose & cross-post: turn one draft into Xiaohongshu (RedNote), WeChat, WeChat Channels, Zhihu, Toutiao and Douyin video script versions; check numbers, names, quotes, title limits and hashtags locally with no auto-posting.",
   "homepage": "https://zhiyuanv.com/crosspost.html",
   "repository": {
